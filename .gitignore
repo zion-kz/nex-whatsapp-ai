@@ -1,0 +1,16 @@
+# Ambientes Virtuais
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs e BD local
+*.log
+*.db

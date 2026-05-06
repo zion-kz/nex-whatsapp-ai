@@ -1,0 +1,45 @@
+{
+  "produtos": [
+    {
+      "id": "basic",
+      "tagline": "A porta de entrada para a automação inteligente no WhatsApp.",
+      "nome": "Plano Básico",
+      "preco": "R$97/mês",
+      "descricao": "Automação simples para atendimento no WhatsApp",
+      "beneficios": [
+        "Respostas automáticas",
+        "Atendimento 24h",
+        "Captação de leads",
+        "Redução de tempo de resposta"
+      ],
+      "indicacao": "Pequenos negócios que querem começar a automatizar",
+      "tempo_ativacao": "24h",
+      "suporte": "Suporte padrão",
+      "limitacoes": [
+        "Sem integração com estoque",
+        "Sem IA avançada"
+      ]
+    },
+    {
+      "id": "pro",
+      "tagline": "Otimize suas vendas e atendimento com a inteligência artificial mais avançada.",
+      "nome": "Plano PRO",
+      "preco": "R$197/mês",
+      "oferta_especial": "Assine hoje e ganhe 15 dias de consultoria gratuita",
+      "comparativo": "Custa menos que um café por dia para ter um vendedor 24h",
+      "descricao": "Sistema completo com IA e automação avançada",
+      "beneficios": [
+        "IA personalizada",
+        "Integração com estoque",
+        "Fluxo de vendas automático",
+        "Qualificação de leads",
+        "Respostas inteligentes",
+        "Aumento de conversão"
+      ],
+      "indicacao": "Empresas que querem escalar vendas",
+      "tempo_ativacao": "48h",
+      "suporte": "Suporte prioritário",
+      "limitacoes": []
+    }
+  ]
+}

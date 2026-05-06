@@ -1,0 +1,31 @@
+{
+  "clientes": [
+    {
+      "telefone": "5511999999999",
+      "nome": "João Silva",
+      "email": "joao@email.com",
+      "endereco": {
+        "rua": "Rua das Flores",
+        "numero": "123",
+        "bairro": "Centro",
+        "cidade": "Rio das Ostras",
+        "estado": "RJ",
+        "cep": "28890-000"
+      },
+      "historico_compras": [
+        {
+          "produto": "Plano PRO",
+          "valor": "R$197/mês",
+          "data": "2026-04-10",
+          "status": "ativo"
+        }
+      ],
+      "ultima_compra": "Plano PRO",
+      "observacoes": "Cliente interessado em automação completa e integração com estoque",
+      "tags": [
+        "quente",
+        "alto_valor"
+      ]
+    }
+  ]
+}
