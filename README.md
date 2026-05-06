@@ -221,7 +221,7 @@ O objetivo do NEX AI Chatbot não é apenas responder mensagens.
 
 ## 💡 Autor
 
-Desenvolvido com foco em automação, inteligência e escala.
+kzin
 
 ---
 
